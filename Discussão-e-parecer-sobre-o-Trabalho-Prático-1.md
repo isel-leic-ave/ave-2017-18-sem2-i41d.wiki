@@ -8,7 +8,7 @@ Mapa de discussões do Trabalho 1 de AVE. Preencher um slot "livre" com número 
 * 10:30 -- Grupo 10
 * 10:45 -- Grupo 5
 * 11:00 -- Grupo 7
-* 11:15 -- 
+* 11:15 -- Grupo 6
 
 * 11:30 -- 
 * 11:45 -- 
