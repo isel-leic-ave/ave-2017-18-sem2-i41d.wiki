@@ -1,0 +1,16 @@
+Mapa de discussões do Trabalho 1 de AVE. Preencher um slot "livre" com número do grupo:
+
+* 09:30 -- 
+* 09:45 -- 
+* 10:00 -- 
+* 10:15 -- 
+
+* 10:30 -- 
+* 10:45 -- 
+* 11:00 -- 
+* 11:15 -- 
+
+* 11:30 -- 
+* 11:45 -- 
+* 12:00 -- 
+* 12:15 -- 
