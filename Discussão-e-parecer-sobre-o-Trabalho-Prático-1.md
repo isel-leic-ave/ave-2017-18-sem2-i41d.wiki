@@ -10,7 +10,7 @@ Mapa de discussões do Trabalho 1 de AVE. Preencher um slot "livre" com número 
 * 11:00 -- Grupo 7
 * 11:15 -- Grupo 6
 
-* 11:30 -- 
+* 11:30 -- Grupo 2
 * 11:45 -- 
 * 12:00 -- Grupo 3
 * 12:15 -- 
