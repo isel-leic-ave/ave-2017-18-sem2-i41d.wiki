@@ -11,6 +11,6 @@ Mapa de discussões do Trabalho 2 de AVE. Preencher um slot "livre" com número 
 * 11:15 -- Grupo 4
                  
 * 11:30 -- Grupo 5
-* 11:45 -- Grupo ...
+* 11:45 -- Grupo 6
 * 12:00 -- Grupo 3
 * 12:15 -- Grupo 12
